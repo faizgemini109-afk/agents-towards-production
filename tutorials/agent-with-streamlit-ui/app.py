@@ -1,5 +1,9 @@
 # app.py (full code combining all steps)
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 import openai
 import streamlit as st
